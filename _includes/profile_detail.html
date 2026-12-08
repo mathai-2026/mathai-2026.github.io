@@ -3,4 +3,7 @@
   id="{{ include.p[0] }}"
 >
   {{ include.p[1].bio }}
+  {% if include.p[1].photo_credit %}
+  <div class="profile-photo-credit">Photo: {{ include.p[1].photo_credit }}</div>
+  {% endif %}
 </div>

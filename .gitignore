@@ -5,3 +5,7 @@ __pycache__/
 # the scripts in _scripts/. Never commit these; the repository is public.
 scripts
 openreview
+
+# Organizer spreadsheets (author emails, preferences, demographics). Never commit.
+*.xlsx
+*.csv

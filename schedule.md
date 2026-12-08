@@ -15,55 +15,59 @@
       </tr>
       <tr>
         <td style="width: 180px;">8:30am - 9:00am</td>
-        <td>Invited Talk: <a href="https://www.cs.cornell.edu/~ellisk/" target="_blank">Kevin Ellis</a> (Cornell)</td>
+        <td>Invited Talk: <a href="https://www.cs.cornell.edu/~ellisk/" target="_blank">Kevin Ellis</a> (Cornell)<br><em>Equation Discovery, from and by Neural Nets</em></td>
       </tr>
       <tr>
         <td style="width: 180px;">9:00am - 9:30am</td>
-        <td>Invited Talk: <a href="https://violetpeng.github.io/" target="_blank">Nanyun Peng</a> (Google &amp; UCLA)</td>
+        <td>Invited Talk: <a href="https://violetpeng.github.io/" target="_blank">Nanyun Peng</a> (Google &amp; UCLA)<br><em>Title TBA</em></td>
       </tr>
       <tr>
         <td style="width: 180px;">9:30am - 10:00am</td>
-        <td>Invited Talk: <a href="https://www.andrew.cmu.edu/user/avigad/" target="_blank">Jeremy Avigad</a> (CMU)</td>
+        <td>Invited Talk: <a href="https://www.andrew.cmu.edu/user/avigad/" target="_blank">Jeremy Avigad</a> (CMU)<br><em>Title TBA</em></td>
       </tr>
       <tr>
         <td style="width: 180px;">10:00am - 11:00am</td>
-        <td>Poster Session 1</td>
+        <td><a href="/papers#poster-session-1">Poster Session 1</a></td>
       </tr>
       <tr>
         <td style="width: 180px;">11:00am - 11:20am</td>
-        <td>Contributed Talk 1</td>
+        <td>Contributed Talk 1: TBA</td>
       </tr>
       <tr>
         <td style="width: 180px;">11:20am - 11:40am</td>
-        <td>Contributed Talk 2</td>
+        <td>Contributed Talk 2: TBA</td>
       </tr>
       <tr>
         <td style="width: 180px;">11:40am - 12:00pm</td>
-        <td>Contributed Talk 3</td>
+        <td>Contributed Talk 3: TBA</td>
       </tr>
       <tr>
-        <td style="width: 180px;">12:00pm - 1:00pm</td>
-        <td>Fireside Chat: <a href="https://cocosci.mit.edu/josh-tenenbaum/" target="_blank">Josh Tenenbaum</a> (MIT) and <a href="https://www.dpmms.cam.ac.uk/~wtg10/" target="_blank">Timothy Gowers</a> (Cambridge)</td>
+        <td style="width: 180px;">12:00pm - 12:15pm</td>
+        <td>Break</td>
       </tr>
       <tr>
-        <td style="width: 180px;">1:00pm - 2:00pm</td>
+        <td style="width: 180px;">12:15pm - 1:15pm</td>
+        <td>Panel Discussion: <em>The Mathematician and the Machine: Doing Mathematics in the AI Era</em><br>Panelists: <a href="https://cocosci.mit.edu/josh-tenenbaum/" target="_blank">Josh Tenenbaum</a> (MIT), <a href="https://www.dpmms.cam.ac.uk/~wtg10/" target="_blank">Timothy Gowers</a> (Cambridge), <a href="https://uva.theopenscholar.com/ken-ono" target="_blank">Ken Ono</a> (Axiom Math &amp; UVA), <a href="https://www.math.toronto.edu/~jacobt/" target="_blank">Jacob Tsimerman</a> (MAISI &amp; University of Toronto), <a href="https://math.stanford.edu/~vakil/" target="_blank">Ravi Vakil</a> (Stanford), <a href="https://people.math.wisc.edu/~ellenberg/" target="_blank">Jordan Ellenberg</a> (UW–Madison)</td>
+      </tr>
+      <tr>
+        <td style="width: 180px;">1:15pm - 2:15pm</td>
         <td>Lunch Break</td>
       </tr>
       <tr>
-        <td style="width: 180px;">2:00pm - 3:00pm</td>
-        <td>Poster Session 2</td>
+        <td style="width: 180px;">2:15pm - 3:15pm</td>
+        <td><a href="/papers#poster-session-2">Poster Session 2</a></td>
       </tr>
       <tr>
-        <td style="width: 180px;">3:00pm - 3:30pm</td>
+        <td style="width: 180px;">3:15pm - 3:30pm</td>
         <td>Coffee Break</td>
       </tr>
       <tr>
         <td style="width: 180px;">3:30pm - 4:30pm</td>
-        <td>Panel Discussion: <a href="https://namin.seas.harvard.edu/" target="_blank">Nada Amin</a> (Harvard), <a href="https://www.cs.toronto.edu/~six/" target="_blank">Xujie Si</a> (University of Toronto), <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech), <a href="https://lianhui.ucsd.edu/" target="_blank">Lianhui Qin</a> (UCSD)</td>
+        <td>Panel Discussion: <em>Beyond Mathematics: How Far Can Verifiable Reasoning Reach in the Real World?</em><br>Panelists: <a href="https://namin.seas.harvard.edu/" target="_blank">Nada Amin</a> (Harvard), <a href="https://www.cs.toronto.edu/~six/" target="_blank">Xujie Si</a> (University of Toronto), <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech), <a href="https://lianhui.ucsd.edu/" target="_blank">Lianhui Qin</a> (UCSD)</td>
       </tr>
       <tr>
         <td style="width: 180px;">4:30pm - 5:00pm</td>
-        <td>Invited Talk: <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech)</td>
+        <td>Invited Talk: <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech)<br><em>Title TBA</em></td>
       </tr>
     </table>
   </div>

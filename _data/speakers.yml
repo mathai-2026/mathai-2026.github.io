@@ -12,6 +12,14 @@ javigad:
     img: "javigad.jpg"
     bio: "Jeremy Avigad is Professor of Philosophy and Mathematical Sciences at CMU, Director of the Hoskinson Center for Formal Mathematics, and Director of the Institute for Computer-Aided Reasoning in Mathematics. He is a foundational figure in the Lean ecosystem, serving on the Lean FRO board and contributing significantly to mathematical logic, formal verification, interactive theorem proving, and proof-assistant formalization."
 
+jellenberg:
+    name: "Jordan Ellenberg"
+    url: "https://people.math.wisc.edu/~ellenberg/"
+    affiliation: "UW–Madison"
+    img: "jellenberg.jpg"
+    photo_credit: 'Mats Rudels (cropped), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
+    bio: "Jordan Ellenberg is the John D. MacArthur Professor and Vilas Distinguished Achievement Professor of Mathematics at the University of Wisconsin–Madison. He is a Guggenheim Fellow, a Fellow of the American Mathematical Society, and the author of the bestseller How Not to Be Wrong. His research spans arithmetic geometry, number theory, combinatorics, and applications of machine learning to pure mathematics, including the FunSearch and PatternBoost work on AI-assisted mathematical discovery."
+
 kellis:
     name: "Kevin Ellis"
     url: "https://www.cs.cornell.edu/~ellisk/"
@@ -33,6 +41,13 @@ tgowers:
     affiliation: "Cambridge"
     img: "tgowers.jpg"
     bio: "Timothy Gowers is the Royal Society Research Professor at the University of Cambridge. He is a Fields Medalist, Fellow of the Royal Society, and recipient of the Sylvester Medal. His research spans combinatorics, functional analysis, additive number theory, higher-order Fourier analysis, and new modes of mathematical collaboration in the AI era."
+
+kono:
+    name: "Ken Ono"
+    url: "https://uva.theopenscholar.com/ken-ono"
+    affiliation: "Axiom Math & UVA"
+    img: "kono.jpg"
+    bio: "Ken Ono is the Founding Mathematician at Axiom Math and Commonwealth Professor of Mathematics at the University of Virginia (on leave). He is a Fellow of the American Mathematical Society and a recipient of Guggenheim and Packard Fellowships. His research spans number theory, combinatorics, and AI for mathematics, including AI systems whose proofs are formally checked in Lean."
 
 npeng:
     name: "Nanyun Peng"
@@ -61,3 +76,18 @@ jtenenbaum:
     affiliation: "MIT"
     img: "jtenenbaum.jpg"
     bio: "Joshua Tenenbaum is Professor of Computational Cognitive Science at MIT. He is MacArthur Fellow and AI2050 Senior Fellow. His research develops computational models of human learning, common-sense reasoning, causal inference, concept learning, and human-AI collaboration."
+
+jtsimerman:
+    name: "Jacob Tsimerman"
+    url: "https://www.math.toronto.edu/~jacobt/"
+    affiliation: "MAISI & University of Toronto"
+    img: "jtsimerman.jpg"
+    photo_credit: 'Simons Foundation (cropped), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+    bio: "Jacob Tsimerman is a Professor of Mathematics at the University of Toronto and the founding Scientific Director of the Mathematical AI Safety Institute (MAISI). He is a 2026 Fields Medalist and a Fellow of the Royal Society. His research spans number theory, arithmetic geometry, Hodge theory, and o-minimality, including the proof of the André–Oort conjecture, and now extends to mathematical foundations for the safety of powerful AI systems."
+
+rvakil:
+    name: "Ravi Vakil"
+    url: "https://math.stanford.edu/~vakil/"
+    affiliation: "Stanford"
+    img: "rvakil.jpg"
+    bio: "Ravi Vakil is the Robert Grimmett Professor of Mathematics at Stanford University and President of the American Mathematical Society. He is a recipient of the Coxeter–James Prize, the Presidential Early Career Award for Scientists and Engineers, and the Chauvenet Prize. His research centers on algebraic geometry, and he advises several AI-for-mathematics efforts, including the Institute for Computer-Aided Reasoning in Mathematics."

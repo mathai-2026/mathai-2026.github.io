@@ -852,3 +852,29 @@ td.gutter {
     grid-template-columns: 1fr;
   }
 }
+
+/* Poster session lists: submission number, then a hanging-indented title. */
+.paper-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.paper-list li {
+  padding-left: 3.2em;
+  text-indent: -3.2em;
+  margin-bottom: 6px;
+}
+
+.paper-number {
+  display: inline-block;
+  width: 3.2em;
+  text-indent: 0;
+  color: #777;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-photo-credit {
+  margin-top: 6px;
+  font-size: 0.8em;
+  color: #777;
+}
