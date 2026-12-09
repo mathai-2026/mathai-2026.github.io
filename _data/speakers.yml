@@ -56,12 +56,6 @@ npeng:
     img: "npeng.jpg"
     bio: "Nanyun Peng is a Senior Staff Research Scientist at Google and an Associate Professor of Computer Science at UCLA (on leave). She is a recipient of the NSF CAREER Award and Google Research Scholar Award. Her research focuses on controllable and creative language generation, multimodal foundation models, automatic evaluation, multilingual natural language understanding, and human-AI collaboration."
 
-qin:
-    name: "Lianhui Qin"
-    url: "https://lianhui.ucsd.edu/"
-    affiliation: "UCSD"
-    img: "lqin.jpg"
-    bio: "Lianhui Qin is an Assistant Professor in the Computer Science and Engineering Department at UC San Diego, where Qin leads the Q-Lab research group. Qin received a PhD from the University of Washington and is a Microsoft Research PhD Fellow and ARC Prize 2025 Paper Track Runner-Up Award recipient. Research focuses on controllable, constrained, and latent reasoning, self-evolving agents, open-ended world and agent modeling, and AI reasoning for science."
 
 xsi:
     name: "Xujie Si"

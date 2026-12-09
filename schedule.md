@@ -23,7 +23,7 @@
       </tr>
       <tr>
         <td style="width: 180px;">9:30am - 10:00am</td>
-        <td>Invited Talk: <a href="https://www.andrew.cmu.edu/user/avigad/" target="_blank">Jeremy Avigad</a> (CMU)<br><em>Title TBA</em></td>
+        <td>Invited Talk: <a href="https://www.andrew.cmu.edu/user/avigad/" target="_blank">Jeremy Avigad</a> (CMU)<br><em>The Future of Mathematics</em></td>
       </tr>
       <tr>
         <td style="width: 180px;">10:00am - 11:00am</td>
@@ -31,15 +31,15 @@
       </tr>
       <tr>
         <td style="width: 180px;">11:00am - 11:20am</td>
-        <td>Contributed Talk 1: TBA</td>
+        <td>Contributed Talk 1: Niket Patel<br><a href="https://openreview.net/forum?id=yrONIkzw4p" target="_blank"><em>Learning to Discover Interesting Mathematics</em></a></td>
       </tr>
       <tr>
         <td style="width: 180px;">11:20am - 11:40am</td>
-        <td>Contributed Talk 2: TBA</td>
+        <td>Contributed Talk 2: Jorge Poco<br><a href="https://openreview.net/forum?id=5w4NzqyUDr" target="_blank"><em>What Has Actually Been Proved? Auditable Paper-to-Lean Alignment with LeanTrail</em></a></td>
       </tr>
       <tr>
         <td style="width: 180px;">11:40am - 12:00pm</td>
-        <td>Contributed Talk 3: TBA</td>
+        <td>Contributed Talk 3: Frederick Rajasekaran<br><a href="https://openreview.net/forum?id=yXCIo6XSU2" target="_blank"><em>A Guard-Aware Junk-Value Linter for Lean 4: Auditing Formal Benchmarks and Improving Autoformalization</em></a></td>
       </tr>
       <tr>
         <td style="width: 180px;">12:00pm - 12:15pm</td>
@@ -63,11 +63,11 @@
       </tr>
       <tr>
         <td style="width: 180px;">3:30pm - 4:30pm</td>
-        <td>Panel Discussion: <em>Beyond Mathematics: How Far Can Verifiable Reasoning Reach in the Real World?</em><br>Panelists: <a href="https://namin.seas.harvard.edu/" target="_blank">Nada Amin</a> (Harvard), <a href="https://www.cs.toronto.edu/~six/" target="_blank">Xujie Si</a> (University of Toronto), <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech), <a href="https://lianhui.ucsd.edu/" target="_blank">Lianhui Qin</a> (UCSD)</td>
+        <td>Panel Discussion: <em>Beyond Mathematics: How Far Can Verifiable Reasoning Reach in the Real World?</em><br>Panelists: <a href="https://namin.seas.harvard.edu/" target="_blank">Nada Amin</a> (Harvard), <a href="https://www.cs.toronto.edu/~six/" target="_blank">Xujie Si</a> (University of Toronto), <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech)</td>
       </tr>
       <tr>
         <td style="width: 180px;">4:30pm - 5:00pm</td>
-        <td>Invited Talk: <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech)<br><em>Title TBA</em></td>
+        <td>Invited Talk: <a href="https://vganesh1.github.io/" target="_blank">Vijay Ganesh</a> (Georgia Tech)<br><em>AIProver: Autoformalization and Proof Synthesis for Research Mathematics</em></td>
       </tr>
     </table>
   </div>
