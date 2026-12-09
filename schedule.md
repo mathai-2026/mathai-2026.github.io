@@ -30,27 +30,27 @@
         <td><a href="/papers#poster-session-1">Poster Session 1</a></td>
       </tr>
       <tr>
-        <td style="width: 180px;">11:00am - 11:20am</td>
+        <td style="width: 180px;">11:00am - 11:15am</td>
         <td>Contributed Talk 1: Niket Patel<br><a href="https://openreview.net/forum?id=yrONIkzw4p" target="_blank"><em>Learning to Discover Interesting Mathematics</em></a></td>
       </tr>
       <tr>
-        <td style="width: 180px;">11:20am - 11:40am</td>
+        <td style="width: 180px;">11:15am - 11:30am</td>
         <td>Contributed Talk 2: Jorge Poco<br><a href="https://openreview.net/forum?id=5w4NzqyUDr" target="_blank"><em>What Has Actually Been Proved? Auditable Paper-to-Lean Alignment with LeanTrail</em></a></td>
       </tr>
       <tr>
-        <td style="width: 180px;">11:40am - 12:00pm</td>
+        <td style="width: 180px;">11:30am - 11:45am</td>
         <td>Contributed Talk 3: Frederick Rajasekaran<br><a href="https://openreview.net/forum?id=yXCIo6XSU2" target="_blank"><em>A Guard-Aware Junk-Value Linter for Lean 4: Auditing Formal Benchmarks and Improving Autoformalization</em></a></td>
       </tr>
       <tr>
-        <td style="width: 180px;">12:00pm - 12:15pm</td>
+        <td style="width: 180px;">11:45am - 12:00pm</td>
         <td>Break</td>
       </tr>
       <tr>
-        <td style="width: 180px;">12:15pm - 1:15pm</td>
-        <td>Panel Discussion: <em>The Mathematician and the Machine: Doing Mathematics in the AI Era</em><br>Panelists: <a href="https://cocosci.mit.edu/josh-tenenbaum/" target="_blank">Josh Tenenbaum</a> (MIT), <a href="https://www.dpmms.cam.ac.uk/~wtg10/" target="_blank">Timothy Gowers</a> (Cambridge), <a href="https://uva.theopenscholar.com/ken-ono" target="_blank">Ken Ono</a> (Axiom Math &amp; UVA), <a href="https://www.math.toronto.edu/~jacobt/" target="_blank">Jacob Tsimerman</a> (MAISI &amp; University of Toronto), <a href="https://math.stanford.edu/~vakil/" target="_blank">Ravi Vakil</a> (Stanford), <a href="https://people.math.wisc.edu/~ellenberg/" target="_blank">Jordan Ellenberg</a> (UW–Madison)</td>
+        <td style="width: 180px;">12:00pm - 1:00pm</td>
+        <td>Panel Discussion: <em>The Mathematician and the Machine: Doing Mathematics in the AI Era</em><br>Tentative panelists: <a href="https://cocosci.mit.edu/josh-tenenbaum/" target="_blank">Josh Tenenbaum</a> (MIT), <a href="https://www.dpmms.cam.ac.uk/~wtg10/" target="_blank">Timothy Gowers</a> (Cambridge), <a href="https://uva.theopenscholar.com/ken-ono" target="_blank">Ken Ono</a> (Axiom Math &amp; UVA), <a href="https://www.math.toronto.edu/~jacobt/" target="_blank">Jacob Tsimerman</a> (MAISI &amp; University of Toronto), <a href="https://math.stanford.edu/~vakil/" target="_blank">Ravi Vakil</a> (Stanford), <a href="https://people.math.wisc.edu/~ellenberg/" target="_blank">Jordan Ellenberg</a> (UW–Madison)</td>
       </tr>
       <tr>
-        <td style="width: 180px;">1:15pm - 2:15pm</td>
+        <td style="width: 180px;">1:00pm - 2:15pm</td>
         <td>Lunch Break</td>
       </tr>
       <tr>
