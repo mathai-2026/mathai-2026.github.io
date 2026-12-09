@@ -17,7 +17,6 @@ jellenberg:
     url: "https://people.math.wisc.edu/~ellenberg/"
     affiliation: "UW–Madison"
     img: "jellenberg.jpg"
-    photo_credit: 'Mats Rudels (cropped), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>'
     bio: "Jordan Ellenberg is the John D. MacArthur Professor and Vilas Distinguished Achievement Professor of Mathematics at the University of Wisconsin–Madison. He is a Guggenheim Fellow, a Fellow of the American Mathematical Society, and the author of the bestseller How Not to Be Wrong. His research spans arithmetic geometry, number theory, combinatorics, and applications of machine learning to pure mathematics, including the FunSearch and PatternBoost work on AI-assisted mathematical discovery."
 
 kellis:
@@ -76,7 +75,6 @@ jtsimerman:
     url: "https://www.math.toronto.edu/~jacobt/"
     affiliation: "MAISI & University of Toronto"
     img: "jtsimerman.jpg"
-    photo_credit: 'Simons Foundation (cropped), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
     bio: "Jacob Tsimerman is a Professor of Mathematics at the University of Toronto and the founding Scientific Director of the Mathematical AI Safety Institute (MAISI). He is a 2026 Fields Medalist and a Fellow of the Royal Society. His research spans number theory, arithmetic geometry, Hodge theory, and o-minimality, including the proof of the André–Oort conjecture, and now extends to mathematical foundations for the safety of powerful AI systems."
 
 rvakil:
