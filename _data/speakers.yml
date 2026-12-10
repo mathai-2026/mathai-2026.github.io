@@ -41,6 +41,13 @@ tgowers:
     img: "tgowers.jpg"
     bio: "Timothy Gowers is the Royal Society Research Professor at the University of Cambridge. He is a Fields Medalist, Fellow of the Royal Society, and recipient of the Sylvester Medal. His research spans combinatorics, functional analysis, additive number theory, higher-order Fourier analysis, and new modes of mathematical collaboration in the AI era."
 
+klauter:
+    name: "Kristin Lauter"
+    url: "https://ai.meta.com/people/786716476205590/kristin-e-lauter/"
+    affiliation: "Meta"
+    img: "klauter.jpg"
+    bio: "Kristin Lauter is Senior Director of FAIR Labs North America at Meta. Before joining Meta in 2021, she spent 22 years at Microsoft Research, where she headed the Cryptography Group. She is a Fellow of the American Mathematical Society, SIAM, AAAS, and the Association for Women in Mathematics, which she served as President, and a recipient of the Selfridge Prize. Her research spans number theory and algebraic geometry applied to cryptography, including elliptic curve and post-quantum cryptography, homomorphic encryption, and AI for cryptography and mathematics."
+
 kono:
     name: "Ken Ono"
     url: "https://uva.theopenscholar.com/ken-ono"
@@ -53,8 +60,7 @@ npeng:
     url: "https://violetpeng.github.io/"
     affiliation: "Google & UCLA"
     img: "npeng.jpg"
-    bio: "Nanyun Peng is a Senior Staff Research Scientist at Google and an Associate Professor of Computer Science at UCLA (on leave). She is a recipient of the NSF CAREER Award and Google Research Scholar Award. Her research focuses on controllable and creative language generation, multimodal foundation models, automatic evaluation, multilingual natural language understanding, and human-AI collaboration."
-
+    bio: "Nanyun (Violet) Peng is an Associate Professor of Computer Science at the University of California, Los Angeles, currently on leave, and a Senior Staff Research Scientist at Google. Her research focuses on AI creativity and AI for discovery. Her work has been recognized with several paper awards, including an Outstanding Paper Award at NAACL 2022 and three Outstanding Paper Awards at EMNLP 2024. She served as Program Chair for ICLR 2025 and EMNLP 2025, and as a board member of NAACL."
 
 xsi:
     name: "Xujie Si"
