@@ -26,6 +26,13 @@ kellis:
     img: "kellis.jpg"
     bio: "Kevin Ellis is an Assistant Professor of Computer Science at Cornell University and NSF CAREER award recipient. His research focuses on program synthesis, neuro-symbolic AI, library learning, abstraction, and systems that learn interpretable programs and concepts."
 
+dgaitsgory:
+    name: "Dennis Gaitsgory"
+    url: "https://people.mpim-bonn.mpg.de/gaitsgde/"
+    affiliation: "Max Planck Institute for Mathematics"
+    img: "dgaitsgory.jpg"
+    bio: "Dennis Gaitsgory is a Director at the Max Planck Institute for Mathematics in Bonn, having previously been a Professor of Mathematics at Harvard University. He is a Member of the National Academy of Sciences and a recipient of the 2025 Breakthrough Prize in Mathematics and the Prize of the European Mathematical Society. His research centers on the geometric Langlands program, representation theory, and derived algebraic geometry, including the proof of the geometric Langlands conjecture with his collaborators."
+
 vganesh:
     name: "Vijay Ganesh"
     url: "https://vganesh1.github.io/"
@@ -35,7 +42,6 @@ vganesh:
 
 tgowers:
     name: "Timothy Gowers"
-    status: "Virtual"
     url: "https://www.dpmms.cam.ac.uk/~wtg10/"
     affiliation: "Cambridge"
     img: "tgowers.jpg"
