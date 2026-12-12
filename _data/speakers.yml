@@ -54,6 +54,13 @@ klauter:
     img: "klauter.jpg"
     bio: "Kristin Lauter is Senior Director of FAIR Labs North America at Meta. Before joining Meta in 2021, she spent 22 years at Microsoft Research, where she headed the Cryptography Group. She is a Fellow of the American Mathematical Society, SIAM, AAAS, and the Association for Women in Mathematics, which she served as President, and a recipient of the Selfridge Prize. Her research spans number theory and algebraic geometry applied to cryptography, including elliptic curve and post-quantum cryptography, homomorphic encryption, and AI for cryptography and mathematics."
 
+hmacbeth:
+    name: "Heather Macbeth"
+    url: "https://www.ma.imperial.ac.uk/~hmacbeth/"
+    affiliation: "Imperial College London"
+    img: "hmacbeth.jpg"
+    bio: "Heather Macbeth is a Senior Lecturer in Pure Mathematics at Imperial College London, on leave from Fordham University. She is a maintainer of Mathlib, the mathematics library for the Lean proof assistant, serves on its admin team, and received a 2022 Microsoft Research Lean Award. Her research spans Kähler geometry, geometric analysis, and the formalization of mathematics, and she is the author of The Mechanics of Proof, an introduction-to-proof text written alongside Lean."
+
 kono:
     name: "Ken Ono"
     url: "https://uva.theopenscholar.com/ken-ono"

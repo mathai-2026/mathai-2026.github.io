@@ -6,7 +6,7 @@
 {% if site.data.accepted_papers and site.data.accepted_papers.size > 0 %}
 {% assign accepted_papers = site.data.accepted_papers | sort: 'number' %}
 {% if site.data.poster_sessions and site.data.poster_sessions.size > 0 %}
-All accepted papers are presented as posters in Atlanta Hall C3 on Saturday, December 12, 2026. Papers are listed by OpenReview submission number within each session; see the [schedule](/schedule) for the full program.
+All accepted papers are presented as posters in Hall C1 (the NeurIPS poster hall) on Saturday, December 12, 2026; talks and panels are in Atlanta Hall C3. Papers are listed by OpenReview submission number within each session; see the [schedule](/schedule) for the full program.
 
 {% assign session_times = "10:00am - 11:00am|2:15pm - 3:15pm" | split: "|" %}
 {% for session_number in (1..2) %}
