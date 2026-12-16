@@ -6,6 +6,7 @@
 
 # News
 
+* MATH-AI 2026 took place on Saturday, December 12, 2026, in Atlanta. Thank you to all of our speakers, panelists, authors, reviewers, and attendees!
 * Poster session assignments are out! Find your paper's session on the [Papers](/papers) page.
 * Our official [workshop schedule](/schedule) is out! See you on Saturday, December 12, 2026, in Atlanta Hall C3.
 * Join our [Discord](https://discord.gg/nkvtSCeNX4) server to stay up to date with MATH-AI announcements, news, and discussions, and connect with fellow members of the community.
